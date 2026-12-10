@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+.env.local
+.env.production
+venv/
+.venv/
+backend/venv/
+
+# Build
+dist/
+build/
+*.egg-info/
+frontend/public-client/dist/
+frontend/admin-portal/dist/
+
+# Testing & Cache
+.pytest_cache/
+.coverage
+htmlcov/
+.running_services.json
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Database files (local test databases)
+test_*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Logs
+*.log

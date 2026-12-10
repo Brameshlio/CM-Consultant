@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-admin-primary: #6C4FF7;
+  --color-admin-dark: #17152A;
+  --color-admin-light: #EEE9FF;
+  --color-admin-bg: #F8F9FB;
+  --color-admin-border: #E7E5E7;
+
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: #171717;
+  background-color: #F8F9FB;
+  -webkit-font-smoothing: antialiased;
+}
