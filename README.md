@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CM CONSULTANT — Digital Consultancy & Client Management Platform
 
 A high-performance, production-grade monorepo web platform built for **CM Consultant**, an established business consultancy practice based in Mysuru, India, led by Principal Consultant **Chethan Gowda**.
@@ -171,3 +172,6 @@ Safely terminates the processes bound to ports 8000, 5173, and 5174. Does not te
 ```
 
 For complete architectural details and troubleshooting, see [PROJECT_RUN_GUIDE.md](file:///C:/Users/brame/OneDrive/Desktop/CMconsulatnt/PROJECT_RUN_GUIDE.md).
+=======
+# CM-Consultant
+>>>>>>> 92701a05a71ab23d4eab71a0005f1550a1670403
